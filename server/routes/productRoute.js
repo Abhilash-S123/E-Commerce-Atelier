@@ -8,4 +8,4 @@ const productRouter = express.Router()
 productRouter.get('/all', getAllProduct)
 productRouter.post('/add', auth, authourize("admin"), addProduct)
 
-export default productRouter
+export default productRouter 
