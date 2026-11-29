@@ -5,5 +5,5 @@ export const errorHandler = (err, req, res, next) => {
 
   res
     .status(statuscode)
-    .json({ success: false, message: err.message || "Internal server errro" });
+    .json({ success: false, message: err.message || "Internal server error" });
 };
