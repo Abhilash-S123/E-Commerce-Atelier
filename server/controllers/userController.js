@@ -13,7 +13,6 @@ const signup = async (req, res, next) => {
     }
 
     const user = await User.findOne({ email });
-    console.log("user", user);
 
     if (user) {
       const error = new Error("Account already exist");
