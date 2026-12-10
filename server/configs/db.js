@@ -8,7 +8,7 @@ const connectDB = async () => {
   }
   await mongoose.connect(DB_URL);
   console.log("DB connected");
-};
+}
 
 export default connectDB;
  

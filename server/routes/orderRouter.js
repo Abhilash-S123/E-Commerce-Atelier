@@ -6,9 +6,9 @@ import { getOrderById, updateStatusById, addOrder } from '../controllers/orderCo
 
 const orderRouter = express.Router()
 
-orderRouter.post('/productorder',addOrder)
-orderRouter.get('/productorder/:id',getOrderById)
-orderRouter.put('/updateorder',updateStatusById)
+orderRouter.post('/productorder', auth, authourize('admin'), addOrder)
+orderRouter.get('/productorder/:id', auth, getOrderById)
+orderRouter.put('/updateorder', auth, authourize('admin'), updateStatusById)
 
 
 export default orderRouter
