@@ -1,5 +1,4 @@
 import Order from "../models/orderModel.js";
-import User from "../models/userModel.js";
 
 const addOrder = async (req, res, next) => {
   try {
@@ -19,7 +18,7 @@ const addOrder = async (req, res, next) => {
 
 const getOrderById = async (req, res, next) => {
   try {
-    const order = await Order.findById(req.params.id).populate('User');
+    const order = await Order.findById(req.params.id).populate('userId');
     if (!order) {
       const error = new Error("Order not found");
       error.statusCode = 404;
